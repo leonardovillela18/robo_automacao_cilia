@@ -1,0 +1,5 @@
+playwright==1.62.0
+camoufox==0.5.6
+defusedxml==0.7.1
+tzdata>=2024.1
+pypdf>=7,<8
